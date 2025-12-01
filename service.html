@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наші Послуги - Frispes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .page-content-wrapper {
+            padding: 100px 60px; 
+            min-height: 60vh; 
+        }
+        .page-content-wrapper h1 {
+            font-size: 42px; 
+            font-weight: 700;
+            color: #1E1E1E;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .page-content-wrapper p {
+            font-size: 18px;
+            color: #4D4D4D;
+            max-width: 800px;
+            margin: 0 auto 20px;
+            line-height: 1.6;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Frispes<span>.</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="workspace.html">Простір</a></li>
+                <li><a href="service.html" style="color: #FF5C00; font-weight: 700;">Послуги</a></li>
+                <li><a href="#">Події</a></li>
+                <li><a href="#">Відгуки</a></li>
+                <li><a href="#">Контакти</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <button class="btn btn-login" id="loginBtn">Вхід</button>
+            <button class="btn btn-signup" id="signupBtn">Реєстрація</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-content-wrapper">
+            <div class="container">
+                <h1>Що ми пропонуємо</h1>
+                <p>
+                    Ми надаємо повний спектр послуг, щоб забезпечити вам комфортне та продуктивне робоче середовище.
+                </p>
+
+                <div class="service-grid">
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h4>Швидкісний Wi-Fi</h4>
+                        <p>Надійний та швидкий інтернет по всій території коворкінгу, щоб ви завжди були на зв'язку.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Кімнати для зустрічей</h4>
+                        <p>Сучасні та обладнані всім необхідним кімнати для переговорів, презентацій та командної роботи.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                        <h4>Кафе та Лаунж-зона</h4>
+                        <p>Затишна зона для відпочинку з безкоштовною кавою, чаєм та снеками, щоб ви могли перезарядитись.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h4>Доступ 24/7</h4>
+                        <p>Працюйте за власним графіком. Ми надаємо цілодобовий доступ для резидентів.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h4>Офісна техніка</h4>
+                        <p>Доступ до принтерів, сканерів та іншого необхідного офісного обладнання.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h4>Організація Подій</h4>
+                        <p>Ми допомагаємо в організації ваших заходів, від невеликих мітапів до великих конференцій.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        </footer>
+
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModalBtn">&times;</span>
+            <div id="loginFormContainer">
+                <h2>Вхід у Frispes</h2>
+                <form id="loginForm">
+                    <label for="loginEmail">Email:</label>
+                    <input type="email" id="loginEmail_svc" name="email" required>
+                    <label for="loginPassword">Пароль:</label>
+                    <input type="password" id="loginPassword_svc" name="password" required>
+                    <button type="submit" class="modal-btn">Увійти</button>
+                </form>
+                <p class="switch-form-link">Немає акаунту? <a href="#" id="switchToRegLink">Зареєструватись</a></p>
+            </div>
+
+            <div id="regFormContainer" class="hidden">
+                <h2>Реєстрація у Frispes</h2>
+                <form id="regForm">
+                    <label for="regName">Ім'я:</label>
+                    <input type="text" id="regName_svc" name="name" required>
+                    <label for="regEmail">Email:</label>
+                    <input type="email" id="regEmail_svc" name="email" required>
+                    <label for="regPassword">Пароль:</label>
+                    <input type="password" id="regPassword_svc" name="password" required>
+                    <label for="regPasswordConfirm">Підтвердіть Пароль:</label>
+                    <input type="password" id="regPasswordConfirm_svc" name="passwordConfirm" required>
+                    <button type="submit" class="modal-btn">Створити акаунт</button>
+                </form>
+                <p class="switch-form-link">Вже є акаунт? <a href="#" id="switchToLoginLink">Увійти</a></p>
+            </div>
+        </div>
+    </div>
+
+    <button id="toTopBtn" title="Повернутись вгору"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
